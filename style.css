@@ -8,7 +8,7 @@
   --line: #e2d9c6;
   --accent: #e09f3e;
   --accent-ink: #9a5b0c;
-  --teal: #2a7f7a;
+  --teal: #26746f;
   --shadow: 0 10px 30px rgba(20, 33, 61, .08);
   --serif: "Fraunces", Georgia, serif;
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -191,6 +191,9 @@ table.data { width: 100%; border-collapse: collapse; }
 @media (max-width: 960px) {
   .hero-grid, .two-col, .skills { grid-template-columns: 1fr; gap: 2rem; }
   .odin-grid, .certs, .projects { grid-template-columns: 1fr 1fr; }
+}
+/* 8 menu items: switch to the menu button earlier */
+@media (max-width: 1120px) {
   .menu-btn { display: inline-block; }
   #menu { display: none; position: absolute; top: 64px; left: 0; right: 0; flex-direction: column; background: var(--bg); border-bottom: 1px solid var(--line); padding: .6rem 4vw 1rem; }
   #menu.open { display: flex; }
@@ -208,3 +211,16 @@ table.data { width: 100%; border-collapse: collapse; }
   .data td { border: 0; padding: .3rem 1rem; }
   .data td::before { content: attr(data-label); display: block; font: 600 .7rem var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
 }
+
+/* ----- 11.11: course cards, homework links, project links ----- */
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.course-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.2rem; }
+.course-card h3 { font: 800 1.5rem var(--serif); }
+.proj-links { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.2rem; margin: .4rem 0 0 !important; flex: 0 !important; }
+.proj-links .link { color: var(--accent-ink); }
+.hw-links { list-style: none; margin: 0 0 1.5rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: .7rem; }
+.hw-links a { display: grid; grid-template-columns: 4rem 1fr auto; align-items: center; gap: .6rem; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: .8rem 1rem; text-decoration: none; color: var(--ink); font-weight: 500; transition: border-color .15s, transform .15s; }
+.hw-links a:hover { border-color: var(--accent); transform: translateX(3px); }
+.hw-links time { font: 800 1rem var(--serif); color: var(--accent-ink); }
+.hw-links b { color: var(--accent-ink); }
+@media (max-width: 640px) { .course-grid { grid-template-columns: 1fr; } }

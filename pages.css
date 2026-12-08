@@ -1,0 +1,49 @@
+/* Extra styles for the sub-pages (Odin courses, Homework). Uses the colours from style.css. */
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.page-hero { padding: 3.5rem 0 2.5rem; background: var(--bg-alt); border-bottom: 1px solid var(--line); }
+.page-hero h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); font-weight: 800; margin-bottom: .8rem; }
+.page-kpis { grid-template-columns: repeat(4, minmax(0, 150px)); margin: 1.6rem 0; }
+.page-kpis div { background: var(--card); border: 1px solid var(--line); }
+.course-tabs { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.4rem; }
+.course-tabs a { text-decoration: none; color: var(--ink); font-weight: 600; font-size: .9rem; padding: .5rem 1rem; border-radius: 999px; border: 1px solid var(--line); background: var(--card); }
+.course-tabs a:hover { border-color: var(--accent); }
+.course-tabs a[aria-current="page"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.covers { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 1.4rem 1.6rem; }
+.covers ul { margin: 0; padding-left: 1.1rem; } .covers li { margin: .35rem 0; }
+.pres { display: grid; grid-template-columns: 1fr 260px; gap: 1.6rem; align-items: start; }
+.pdf { width: 100%; aspect-ratio: 16 / 10; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+.pdf-fallback { padding: 2rem; }
+.pres-side { display: grid; gap: .6rem; justify-items: start; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 1.3rem; }
+.pres-side h3 { font-size: 1.1rem; margin: .4rem 0 0; }
+.pres-side p { margin: 0; font-size: .9rem; }
+.work-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.4rem; }
+.work-card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; transition: transform .2s, box-shadow .2s; }
+.work-card:hover { transform: translateY(-3px); box-shadow: 0 14px 30px -18px rgba(20, 33, 61, .45); }
+.work-card img { width: 100%; height: auto; display: block; border-bottom: 1px solid var(--line); }
+.work-body { padding: 1.1rem 1.3rem 1.3rem; display: flex; flex-direction: column; gap: .3rem; flex: 1; }
+.work-body h3 { font-size: 1.25rem; margin: .3rem 0 0; }
+.work-body p { margin: 0; color: var(--muted); font-size: .94rem; }
+.work-body .links { margin-top: auto; padding-top: .7rem; display: flex; gap: 1.2rem; }
+.work-body .link { color: var(--accent-ink); }
+/* homework */
+.hw-list { display: grid; gap: 2rem; }
+.hw { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 1.6rem 1.8rem; scroll-margin-top: 80px; }
+.hw-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 1rem; border-bottom: 1px solid var(--line); padding-bottom: .8rem; margin-bottom: 1rem; }
+.hw-head time { font: 800 1rem var(--serif); color: var(--accent-ink); }
+.hw-head h2 { margin: 0; font-size: 1.5rem; }
+.hw-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 1.8rem; }
+.hw h3 { font: 700 .75rem var(--sans, "Inter", sans-serif); text-transform: uppercase; letter-spacing: .1em; color: var(--teal); margin: 1rem 0 .3rem; }
+.hw-text h3:first-child, .hw-out h3 { margin-top: 0; }
+.hw p { margin: 0; }
+.hw pre { margin: 0; background: #1b2540; color: #f1ece0; border-radius: 12px; padding: 1rem 1.1rem; overflow-x: auto; font: 400 .82rem/1.55 "JetBrains Mono", Menlo, monospace; }
+.hw-out { margin: 0; }
+.hw-out img { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); display: block; }
+.hw-out figcaption { margin-top: .5rem; }
+.hw-out .link { color: var(--accent-ink); }
+@media (max-width: 860px) {
+  .pres, .hw-grid { grid-template-columns: 1fr; }
+  .page-kpis { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) { .hw { padding: 1.2rem; } }
+h2[id], section[id] { scroll-margin-top: 80px; }
+.hw-grid > *, .pres > * { min-width: 0; }

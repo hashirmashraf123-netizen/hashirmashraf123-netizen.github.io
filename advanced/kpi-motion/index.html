@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KPI Motion – animated dashboard · Hashir M. Asharaf</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <p class="eyebrow"><span class="live" aria-hidden="true"></span> Live · Kochi Coffee Co. · October 2026</p>
+      <h1>KPI Motion</h1>
+      <p class="intro">An animation practice dashboard for Advanced HTML &amp; CSS: every movement uses <code>transform</code>, <code>transition</code> or <code>@keyframes</code>.</p>
+    </div>
+    <div class="actions">
+      <button type="button" id="replay" class="btn">Replay animations</button>
+      <button type="button" id="motion" class="btn ghost" aria-pressed="false">Reduce motion</button>
+    </div>
+  </header>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Espresso ▲ 12 %</span><span>Filter coffee ▲ 4 %</span><span>Masala chai ▲ 21 %</span><span>Cold brew ▼ 6 %</span><span>Banana bread ▲ 9 %</span>
+      <span>Espresso ▲ 12 %</span><span>Filter coffee ▲ 4 %</span><span>Masala chai ▲ 21 %</span><span>Cold brew ▼ 6 %</span><span>Banana bread ▲ 9 %</span>
+    </div>
+  </div>
+
+  <main class="dash" id="dash">
+    <section class="kpis" aria-label="Key numbers">
+      <article class="flip" tabindex="0" style="--i:0">
+        <div class="flip-inner">
+          <div class="face front"><small>Revenue</small><b data-count="18420" data-prefix="€ ">€ 0</b><span class="up">▲ 14 % vs Sept</span></div>
+          <div class="face back"><small>How it's counted</small><p>Sum of all receipts in October, before VAT.</p></div>
+        </div>
+      </article>
+      <article class="flip" tabindex="0" style="--i:1">
+        <div class="flip-inner">
+          <div class="face front"><small>Cups sold</small><b data-count="6215">0</b><span class="up">▲ 9 %</span></div>
+          <div class="face back"><small>How it's counted</small><p>Every drink on a receipt, including refills.</p></div>
+        </div>
+      </article>
+      <article class="flip" tabindex="0" style="--i:2">
+        <div class="flip-inner">
+          <div class="face front"><small>Average bill</small><b data-count="6.85" data-decimals="2" data-prefix="€ ">€ 0</b><span class="down">▼ 2 %</span></div>
+          <div class="face back"><small>How it's counted</small><p>Revenue divided by the number of receipts (2 689).</p></div>
+        </div>
+      </article>
+      <article class="flip" tabindex="0" style="--i:3">
+        <div class="flip-inner">
+          <div class="face front"><small>Return customers</small><b data-count="62" data-suffix=" %">0 %</b><span class="up">▲ 5 pts</span></div>
+          <div class="face back"><small>How it's counted</small><p>Loyalty-card customers who came at least twice.</p></div>
+        </div>
+      </article>
+    </section>
+    <p class="hint">Hover or focus a card to flip it (3D <code>rotateY</code>).</p>
+
+    <section class="panel bars-panel" aria-labelledby="bars-h">
+      <h2 id="bars-h">Weekly revenue</h2>
+      <ol class="bars">
+        <li style="--v:62; --i:0"><span class="bar"></span><b>€ 3 720</b><small>Week 1</small></li>
+        <li style="--v:78; --i:1"><span class="bar"></span><b>€ 4 680</b><small>Week 2</small></li>
+        <li style="--v:70; --i:2"><span class="bar"></span><b>€ 4 200</b><small>Week 3</small></li>
+        <li style="--v:97; --i:3"><span class="bar"></span><b>€ 5 820</b><small>Week 4</small></li>
+      </ol>
+    </section>
+
+    <section class="panel ring-panel" aria-labelledby="ring-h">
+      <h2 id="ring-h">Monthly goal</h2>
+      <div class="ring" role="img" aria-label="Goal progress: 92 percent of 20 000 euros">
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <circle class="track" cx="60" cy="60" r="50"/>
+          <circle class="value" cx="60" cy="60" r="50" style="--p:92"/>
+        </svg>
+        <b>92 %</b>
+      </div>
+      <p class="muted">€ 18 420 of € 20 000</p>
+    </section>
+
+    <section class="panel mix-panel" aria-labelledby="mix-h">
+      <h2 id="mix-h">Sales mix</h2>
+      <ul class="mix">
+        <li style="--v:41; --i:0"><span>Espresso drinks</span><i></i><b>41 %</b></li>
+        <li style="--v:24; --i:1"><span>Masala chai</span><i></i><b>24 %</b></li>
+        <li style="--v:19; --i:2"><span>Filter coffee</span><i></i><b>19 %</b></li>
+        <li style="--v:16; --i:3"><span>Food</span><i></i><b>16 %</b></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>Data is invented for practice · Hashir Mangalathu Asharaf · The Odin Project – Advanced HTML &amp; CSS</footer>
+  <script src="script.js"></script>
+</body>
+</html>

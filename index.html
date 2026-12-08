@@ -24,10 +24,11 @@
       <nav id="menu" aria-label="Main">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
-        <a href="#activities">Class work</a>
-        <a href="#odin">Odin</a>
+        <a href="#activities">Class activities</a>
+        <a href="#projects">Past projects</a>
+        <a href="#odin">Odin Project</a>
+        <a href="#homework">Homework</a>
         <a href="#certificates">Certificates</a>
-        <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
       </nav>
       <button class="theme-btn" type="button" aria-label="Switch colour theme">◐</button>
@@ -52,8 +53,8 @@
           <dl class="kpis">
             <div><dt>Semester</dt><dd>6<small>/8</small></dd></div>
             <div><dt>Certificates</dt><dd>3</dd></div>
-            <div><dt>Class tasks</dt><dd>6</dd></div>
-            <div><dt>Odin lessons</dt><dd>20</dd></div>
+            <div><dt>Class tasks</dt><dd>7</dd></div>
+            <div><dt>Odin courses</dt><dd>4</dd></div>
           </dl>
           <div class="spark" aria-hidden="true"><i style="--h:30%"></i><i style="--h:45%"></i><i style="--h:38%"></i><i style="--h:62%"></i><i style="--h:55%"></i><i style="--h:80%"></i><i style="--h:92%"></i></div>
           <p class="rc-note">Trend: learning more every semester ↗</p>
@@ -136,7 +137,7 @@
                 <td data-label="Date"><time datetime="2026-10-07">07.10.2026</time></td>
                 <td data-label="Task"><b>All HTML elements + Odin</b></td>
                 <td data-label="What I did">An explorer of all 139 MDN elements with live examples, search and a category chart. Started Odin Intermediate HTML &amp; CSS.</td>
-                <td data-label="Open"><a class="pill" href="tasks/html-elements/index.html">Explorer</a> <a class="pill" href="#odin">Odin work</a></td>
+                <td data-label="Open"><a class="pill" href="tasks/html-elements/index.html">Explorer</a> <a class="pill" href="odin-intermediate.html">Odin work</a></td>
               </tr>
               <tr>
                 <td data-label="Date"><time datetime="2026-10-14">14.10.2026</time></td>
@@ -156,102 +157,109 @@
                 <td data-label="What I did">Notes for 11 JavaScript Basics lessons, Rock Paper Scissors (console and buttons), Etch-a-Sketch with a heatmap mode, a Calculator with a history tape, and a presentation.</td>
                 <td data-label="Open"><a class="pill" href="basics/js-basics-lessons/index.html">Notes</a> <a class="pill" href="basics/rock-paper-scissors/index.html">RPS</a> <a class="pill" href="basics/etch-a-sketch/index.html">Etch-a-Sketch</a> <a class="pill" href="basics/calculator/index.html">Calculator</a> <a class="pill" href="assets/decks/JavaScript_Basics_Presentation.pptx" download>Slides</a></td>
               </tr>
+              <tr>
+                <td data-label="Date"><time datetime="2026-11-11">11.11.2026</time></td>
+                <td data-label="Task"><b>Profile upgrade + Advanced HTML &amp; CSS</b></td>
+                <td data-label="What I did">Added the menus from the task, a page for every Odin course with slides and script, PDFs of all presentations and a Homework page. Finished Advanced HTML &amp; CSS: 15 lessons, the Homepage and KPI Motion.</td>
+                <td data-label="Open"><a class="pill" href="odin-advanced.html">Advanced</a> <a class="pill" href="homework.html">Homework</a> <a class="pill" href="assets/pdf/Advanced_HTML_CSS_Presentation.pdf">Slides</a></td>
+              </tr>
             </tbody>
           </table>
         </div>
       </div>
     </section>
 
-    <!-- ===== Odin ===== -->
-    <section class="section alt" id="odin" aria-labelledby="odin-h">
+    <!-- ===== Projects ===== -->
+    <section class="section alt" id="projects" aria-labelledby="proj-h">
       <div class="wrap">
         <p class="num">04</p>
-        <h2 id="odin-h">The Odin Project</h2>
-        <p class="sub">A free, open-source web development curriculum. Every practice example I build uses small data or dashboard ideas.</p>
-        <div class="odin-grid">
-          <article class="odin-card main-card">
-            <span class="tag">Completed</span>
-            <h3>Intermediate HTML &amp; CSS</h3>
-            <p>20 lessons – SVG, tables, CSS units and functions, custom properties, forms and validation, and CSS Grid. Each lesson has my notes, a live demo and check-yourself questions.</p>
-            <a class="btn small" href="odin/index.html">Open all 20 lessons</a>
+        <h2 id="proj-h">Past projects</h2>
+        <p class="sub">Course projects I presented as slide decks – open them as PDF in the browser or download the PowerPoint.</p>
+        <div class="projects">
+          <article class="project">
+            <p class="p-num">P1</p>
+            <h3>C++ Programming</h3>
+            <p>From the first program to functions, arrays and object-oriented programming – with code examples on every slide.</p>
+            <ul class="meta"><li>34 slides</li><li>Entri course</li></ul>
+            <p class="proj-links"><a class="link" href="assets/pdf/cpp-programming.pdf" target="_blank" rel="noopener">View PDF ↗</a> <a class="link" href="assets/projects/cpp-programming.pptx" download>PPTX ↓</a></p>
           </article>
-          <article class="odin-card">
-            <span class="tag">Project</span>
-            <h3>Sign-up Form – “DataNest”</h3>
-            <p>Split-screen design with HTML validation and a password match check.</p>
-            <a class="link" href="odin/projects/sign-up-form/index.html">Live demo →</a>
+          <article class="project">
+            <p class="p-num">P2</p>
+            <h3>Generative AI with RAG &amp; LangChain</h3>
+            <p>How retrieval-augmented generation makes AI answers more accurate, and how LangChain links models, tools and memory.</p>
+            <ul class="meta"><li>30 slides</li><li>Udemy course</li></ul>
+            <p class="proj-links"><a class="link" href="assets/pdf/genai-rag-langchain.pdf" target="_blank" rel="noopener">View PDF ↗</a> <a class="link" href="assets/projects/genai-rag-langchain.pptx" download>PPTX ↓</a></p>
           </article>
-          <article class="odin-card">
-            <span class="tag">Project</span>
-            <h3>Admin Dashboard</h3>
-            <p>An analytics workspace built with CSS Grid: sidebar, header, report cards.</p>
-            <a class="link" href="odin/projects/admin-dashboard/index.html">Live demo →</a>
-          </article>
-          <article class="odin-card">
-            <span class="tag">Exercises</span>
-            <h3>CSS Grid practice</h3>
-            <p>Holy Grail, Responsive Holy Grail and a Grid-only dashboard mock-up.</p>
-            <a class="link" href="odin/exercises/03-grid-dashboard-mockup/index.html">Mock-up →</a>
-          </article>
-          <article class="odin-card main-card">
-            <span class="tag">Completed</span>
-            <h3>Foundations – JavaScript Basics</h3>
-            <p>11 lessons – variables, data types, functions, problem solving, loops and arrays, the DOM and objects. Every lesson has a code example with a Run button.</p>
-            <a class="btn small" href="basics/js-basics-lessons/index.html">Open my JavaScript Basics notes</a>
-          </article>
-          <article class="odin-card">
-            <span class="tag">Project</span>
-            <h3>Rock Paper Scissors</h3>
-            <p>A console version, then a button version: first to 5, with win rate and choice stats.</p>
-            <a class="link" href="basics/rock-paper-scissors/index.html">Live demo →</a>
-            <a class="link" href="basics/rock-paper-scissors/console.html">Console version →</a>
-          </article>
-          <article class="odin-card">
-            <span class="tag">Project</span>
-            <h3>Etch-a-Sketch</h3>
-            <p>A flexbox grid up to 100 × 100 with random colours and a heatmap mode that darkens on every pass.</p>
-            <a class="link" href="basics/etch-a-sketch/index.html">Live demo →</a>
-          </article>
-          <article class="odin-card">
-            <span class="tag">Project</span>
-            <h3>Calculator</h3>
-            <p>Chained operations, rounding, a ÷ 0 message, keyboard support and a clickable history tape.</p>
-            <a class="link" href="basics/calculator/index.html">Live demo →</a>
-          </article>
-          <article class="odin-card main-card">
-            <span class="tag">In progress</span>
-            <h3>JavaScript Course – Organizing Your JavaScript Code</h3>
-            <p>Objects, object constructors and prototypes, factory functions, closures and the module pattern. My notes page has a code example with a Run button for every lesson.</p>
-            <a class="btn small" href="js/odin-js-lessons/index.html">Open my JavaScript notes</a>
-          </article>
-          <article class="odin-card">
-            <span class="tag">Project</span>
-            <h3>Library – “Data Shelf”</h3>
-            <p>A reading list built with a Book constructor and prototype methods, with reading stats, filters and sorting.</p>
-            <a class="link" href="js/odin-library/index.html">Live demo →</a>
-          </article>
-          <article class="odin-card">
-            <span class="tag">Project</span>
-            <h3>Tic Tac Toe</h3>
-            <p>Factory functions and modules only, with a live match report: score, win share and a round log.</p>
-            <a class="link" href="js/odin-tic-tac-toe/index.html">Live demo →</a>
-          </article>
-          <article class="odin-card">
-            <span class="tag">Slides</span>
-            <h3>Presentations</h3>
-            <p>My slides for the Odin courses (PowerPoint).</p>
-            <a class="link" href="assets/decks/Odin_Presentation.pptx" download>HTML &amp; CSS ↓</a>
-            <a class="link" href="assets/decks/Odin_JavaScript_Presentation.pptx" download>JavaScript ↓</a>
-            <a class="link" href="assets/decks/JavaScript_Basics_Presentation.pptx" download>JS Basics ↓</a>
+          <article class="project">
+            <p class="p-num">P3</p>
+            <h3>AI Management System</h3>
+            <p>Managing AI responsibly: risks, leadership roles, monitoring and implementing the ISO 42001 standard.</p>
+            <ul class="meta"><li>27 slides</li><li>Great Learning course</li></ul>
+            <p class="proj-links"><a class="link" href="assets/pdf/ai-management-system.pdf" target="_blank" rel="noopener">View PDF ↗</a> <a class="link" href="assets/projects/ai-management-system.pptx" download>PPTX ↓</a></p>
           </article>
         </div>
+        <p class="more"><a class="btn small" href="assets/decks/Mini_Projects.pptx" download>Download all three in one deck (97 slides)</a></p>
+      </div>
+    </section>
+
+    <!-- ===== Odin ===== -->
+    <section class="section" id="odin" aria-labelledby="odin-h">
+      <div class="wrap">
+        <p class="num">05</p>
+        <h2 id="odin-h">The Odin Project</h2>
+        <p class="sub">A free, open-source web development curriculum. Each course has its own page with basic details, my presentation and speaker script, and all my practical work.</p>
+        <div class="course-grid">
+          <article class="odin-card course-card">
+            <span class="tag">Course 1 · 28.10</span>
+            <h3>Foundations</h3>
+            <p>JavaScript Basics: 11 lessons with runnable examples, Rock Paper Scissors, Etch-a-Sketch and a Calculator.</p>
+            <p class="proj-links"><a class="btn small" href="odin-foundations.html">Open the course page<span class="sr"> for Foundations</span></a> <a class="link" href="assets/pdf/JavaScript_Basics_Presentation.pdf" target="_blank" rel="noopener">Slides (PDF) ↗</a></p>
+          </article>
+          <article class="odin-card course-card">
+            <span class="tag">Course 2 · 14.10</span>
+            <h3>Intermediate HTML &amp; CSS</h3>
+            <p>20 lessons on SVG, tables, CSS functions, forms and Grid, three Grid exercises, a sign-up form and an admin dashboard.</p>
+            <p class="proj-links"><a class="btn small" href="odin-intermediate.html">Open the course page<span class="sr"> for Intermediate HTML &amp; CSS</span></a> <a class="link" href="assets/pdf/Odin_Presentation.pdf" target="_blank" rel="noopener">Slides (PDF) ↗</a></p>
+          </article>
+          <article class="odin-card course-card">
+            <span class="tag">Course 3 · 21.10</span>
+            <h3>JavaScript</h3>
+            <p>Organizing Your JavaScript Code: objects, constructors, factories and modules – with the Library and Tic Tac Toe.</p>
+            <p class="proj-links"><a class="btn small" href="odin-javascript.html">Open the course page<span class="sr"> for JavaScript</span></a> <a class="link" href="assets/pdf/Odin_JavaScript_Presentation.pdf" target="_blank" rel="noopener">Slides (PDF) ↗</a></p>
+          </article>
+          <article class="odin-card course-card">
+            <span class="tag">Course 4 · 11.11</span>
+            <h3>Advanced HTML &amp; CSS</h3>
+            <p>Animation, accessibility and responsive design: 15 lessons with live demos, the Homepage and KPI Motion.</p>
+            <p class="proj-links"><a class="btn small" href="odin-advanced.html">Open the course page<span class="sr"> for Advanced HTML &amp; CSS</span></a> <a class="link" href="assets/pdf/Advanced_HTML_CSS_Presentation.pdf" target="_blank" rel="noopener">Slides (PDF) ↗</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Homework ===== -->
+    <section class="section alt" id="homework" aria-labelledby="hw-h">
+      <div class="wrap">
+        <p class="num">06</p>
+        <h2 id="hw-h">Homework</h2>
+        <p class="sub">Every class task with the question, my answer, a piece of the code and the output.</p>
+        <ul class="hw-links">
+            <li><a href="homework.html#hw-16-09"><time>16.09</time><span>HTML profile page</span><b aria-hidden="true">→</b></a></li>
+            <li><a href="homework.html#hw-30-09"><time>30.09</time><span>About me, education and a topic</span><b aria-hidden="true">→</b></a></li>
+            <li><a href="homework.html#hw-07-10"><time>07.10</time><span>All HTML elements</span><b aria-hidden="true">→</b></a></li>
+            <li><a href="homework.html#hw-14-10"><time>14.10</time><span>Certificates, projects and this site</span><b aria-hidden="true">→</b></a></li>
+            <li><a href="homework.html#hw-21-10"><time>21.10</time><span>Library and Tic Tac Toe</span><b aria-hidden="true">→</b></a></li>
+            <li><a href="homework.html#hw-28-10"><time>28.10</time><span>JavaScript Basics</span><b aria-hidden="true">→</b></a></li>
+            <li><a href="homework.html#hw-11-11"><time>11.11</time><span>Profile upgrade + Advanced HTML &amp; CSS</span><b aria-hidden="true">→</b></a></li>
+        </ul>
+        <p class="more"><a class="btn small" href="homework.html">Open all homework with code and output</a></p>
       </div>
     </section>
 
     <!-- ===== Certificates ===== -->
     <section class="section" id="certificates" aria-labelledby="cert-h">
       <div class="wrap">
-        <p class="num">05</p>
+        <p class="num">07</p>
         <h2 id="cert-h">Certificates</h2>
         <div class="certs">
           <figure class="cert">
@@ -273,47 +281,15 @@
             <figcaption><b>Generative AI with RAG and LangChain</b><span>Udemy · 30 Apr 2025 · 28 h</span></figcaption>
           </figure>
         </div>
-        <p class="more"><a class="btn ghost small" href="assets/decks/Certifications.pptx" download>Download the Certifications deck (PPTX)</a> <span class="muted">More certificates (SQL, Power BI) coming soon.</span></p>
-      </div>
-    </section>
-
-    <!-- ===== Projects ===== -->
-    <section class="section alt" id="projects" aria-labelledby="proj-h">
-      <div class="wrap">
-        <p class="num">06</p>
-        <h2 id="proj-h">Mini projects</h2>
-        <div class="projects">
-          <article class="project">
-            <p class="p-num">P1</p>
-            <h3>C++ Programming</h3>
-            <p>From the first program to functions, arrays and object-oriented programming – with code examples on every slide.</p>
-            <ul class="meta"><li>34 slides</li><li>Entri course</li></ul>
-            <a class="link" href="assets/projects/cpp-programming.pptx" download>Download PPTX ↓</a>
-          </article>
-          <article class="project">
-            <p class="p-num">P2</p>
-            <h3>Generative AI with RAG &amp; LangChain</h3>
-            <p>How retrieval-augmented generation makes AI answers more accurate, and how LangChain links models, tools and memory.</p>
-            <ul class="meta"><li>30 slides</li><li>Udemy course</li></ul>
-            <a class="link" href="assets/projects/genai-rag-langchain.pptx" download>Download PPTX ↓</a>
-          </article>
-          <article class="project">
-            <p class="p-num">P3</p>
-            <h3>AI Management System</h3>
-            <p>Managing AI responsibly: risks, leadership roles, monitoring and implementing the ISO 42001 standard.</p>
-            <ul class="meta"><li>27 slides</li><li>Great Learning course</li></ul>
-            <a class="link" href="assets/projects/ai-management-system.pptx" download>Download PPTX ↓</a>
-          </article>
-        </div>
-        <p class="more"><a class="btn small" href="assets/decks/Mini_Projects.pptx" download>Download all three in one deck (97 slides)</a></p>
+        <p class="more"><a class="btn small" href="assets/pdf/Certifications.pdf" target="_blank" rel="noopener">View the Certifications deck (PDF)</a> <a class="btn ghost small" href="assets/decks/Certifications.pptx" download>PPTX ↓</a> <span class="muted">More certificates (SQL, Power BI) coming soon.</span></p>
       </div>
     </section>
 
     <!-- ===== Contact ===== -->
-    <section class="section" id="contact" aria-labelledby="contact-h">
+    <section class="section alt" id="contact" aria-labelledby="contact-h">
       <div class="wrap two-col">
         <div>
-          <p class="num">07</p>
+          <p class="num">08</p>
           <h2 id="contact-h">Contact</h2>
           <p class="prose">Looking for a junior analyst or a traineeship student? Send me a message.</p>
           <ul class="contact-list">
