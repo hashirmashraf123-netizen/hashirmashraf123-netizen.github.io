@@ -75,7 +75,7 @@ form.addEventListener("submit", (e) => {
   const d = new FormData(form);
   const subject = encodeURIComponent("Message from " + d.get("name") + " (profile site)");
   const body = encodeURIComponent(d.get("message") + "\n\n– " + d.get("name") + " <" + d.get("email") + ">");
-  window.location.href = "mailto:hashrmashraf123@gmail.com?subject=" + subject + "&body=" + body;
+  window.location.href = "mailto:hashirmashraf123@gmail.com?subject=" + subject + "&body=" + body;
   status.textContent = "Your email app should open now. Thank you!";
   status.className = "form-status ok";
 });
