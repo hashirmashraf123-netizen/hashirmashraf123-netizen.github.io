@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- HEAD: page settings, title and styles -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hashir Mangalathu Asharaf – About Me, Education and the Kerala Backwaters</title>
+  <style>
+    body { font-family: "Trebuchet MS", Verdana, sans-serif; max-width: 900px; margin: 0 auto; padding: 24px 16px 48px; line-height: 1.6; color: #1e293b; background: #f8fafc; }
+    h1 { color: #1e3a8a; margin-bottom: 0; }
+    .subtitle { color: #64748b; margin-top: 4px; }
+    h2 { color: #1e3a8a; border-bottom: 2px solid #93c5fd; padding-bottom: 4px; }
+    h3 { color: #334155; }
+    li { margin: 2px 0; }
+    hr { border: none; height: 4px; background: linear-gradient(90deg, #1e3a8a, #16a34a); margin: 2.5rem 0; }
+    /* Coloured box for the interesting topic */
+    .topic { background: #064e3b; color: #ecfdf5; padding: 24px; border-radius: 14px; }
+    .topic h2, .topic h3 { color: #fde68a; border-color: #34d399; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 12px; margin: 16px 0; }
+    .gallery figure { margin: 0; background: #065f46; border-radius: 10px; overflow: hidden; }
+    .gallery img { width: 100%; height: 170px; object-fit: cover; display: block; }
+    .gallery figcaption { padding: 6px 10px; font-size: 0.85rem; }
+    .topic table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+    .topic th, .topic td { border: 1px solid #34d399; padding: 6px 10px; text-align: left; }
+    .topic th { background: #047857; }
+    .topic a { color: #fde68a; font-weight: bold; }
+    .credit { font-size: 0.8rem; color: #a7f3d0; }
+  </style>
+</head>
+
+<!-- BODY: everything shown on the page -->
+<body>
+
+  <!-- 1. Main heading -->
+  <h1>Hashir Mangalathu Asharaf</h1>
+  <p class="subtitle">Web Technologies · Task for 30.09.2026 · Riga Nordic University</p>
+
+  <!-- 2. About me -->
+  <h2>About me</h2>
+  <p>I am <strong>Hashir</strong>, a student from <strong>Kerala, India</strong>, now living in <strong>Riga, Latvia</strong>. I am in the 6th semester of my Bachelor's in Information Technology, and my goal is to work as a <em>data analyst</em>.</p>
+  <p>I like questions that can be answered with numbers: Which product sells best? Why did sales drop in March? What will happen next month? Outside studying I play cricket and football, cook Kerala food for my flatmates and plan cheap trips around Europe.</p>
+
+  <h3>Three things about me</h3>
+  <ul type="square">
+    <li>I speak <strong>Malayalam</strong>, English and Hindi, and I am learning a little Latvian.</li>
+    <li>My favourite tools:
+      <ul type="disc">
+        <li>Excel – pivot tables and charts</li>
+        <li>SQL – for asking questions to a database</li>
+        <li>Power BI – for dashboards (learning)</li>
+      </ul>
+    </li>
+    <li>I start every morning with a strong cup of Kerala tea.</li>
+  </ul>
+
+  <!-- 3. Education -->
+  <h2>Education</h2>
+
+  <!-- 3A. School: unordered list with a nested list -->
+  <h3>School</h3>
+  <ul type="disc">
+    <li>Secondary school in Kerala, India
+      <ul type="circle">
+        <li>Favourite subjects: Mathematics and Computer Science</li>
+        <li>Took part in the school maths quiz team</li>
+      </ul>
+    </li>
+    <li>Higher secondary education (Science stream with Computer Science)
+      <ul type="circle">
+        <li>Subjects: Mathematics, Physics, Chemistry, Computer Science</li>
+        <li>First programming experience: small programs in C++ and Python</li>
+      </ul>
+    </li>
+  </ul>
+
+  <!-- 3B. University: ordered list with nested ordered lists -->
+  <h3>University – Riga Nordic University</h3>
+  <ol type="A">
+    <li>Years 1–2: the foundations
+      <ol type="1">
+        <li>Mathematics and Algorithms and Data Structures</li>
+        <li>Business Research Methods and IT Software Project Management</li>
+        <li>Java Development Fundamentals and Object-Oriented Programming</li>
+      </ol>
+    </li>
+    <li>Year 3, semester 5: working with data
+      <ol type="1">
+        <li>Big Data Processing</li>
+        <li>Optimisation Theory and Scientific Forecasting</li>
+        <li>System Theory and System Analysis</li>
+      </ol>
+    </li>
+    <li>Year 3, semester 6 (now)
+      <ol type="1">
+        <li>Web Technologies</li>
+        <li>Generative Artificial Intelligence Applications</li>
+        <li>Blockchain Technologies</li>
+        <li>Traineeship</li>
+      </ol>
+    </li>
+  </ol>
+
+  <!-- 4. Separator line -->
+  <hr>
+
+  <!-- 5. Interesting topic: the Kerala Backwaters (coloured box) -->
+  <section class="topic">
+    <h2>Interesting topic: the Kerala Backwaters</h2>
+    <p>The <strong>backwaters</strong> are a network of lagoons, lakes, rivers and canals that runs along the coast of my home state, Kerala. Some of the water is fresh, some is salty from the Arabian Sea, and many villages can only be reached by boat. Tourists travel through them on <em>kettuvallam</em> – old rice boats that are now floating hotels called houseboats.</p>
+
+    <!-- Five pictures from Wikimedia Commons -->
+    <div class="gallery">
+      <figure>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Kerala_backwaters%2C_Houseboat%2C_India.jpg/960px-Kerala_backwaters%2C_Houseboat%2C_India.jpg" alt="A traditional houseboat with a curved roof on the Kerala backwaters">
+        <figcaption>1. A houseboat (kettuvallam)</figcaption>
+      </figure>
+      <figure>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Kerala_backwaters%2C_Vembanad_Lake%2C_India.jpg/960px-Kerala_backwaters%2C_Vembanad_Lake%2C_India.jpg" alt="Wide open water of Vembanad Lake">
+        <figcaption>2. Vembanad Lake, the longest lake in India</figcaption>
+      </figure>
+      <figure>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Kerala_backwaters%2C_Canal%2C_Palm_trees%2C_India.jpg/960px-Kerala_backwaters%2C_Canal%2C_Palm_trees%2C_India.jpg" alt="A narrow canal lined with coconut palm trees">
+        <figcaption>3. A canal lined with coconut palms</figcaption>
+      </figure>
+      <figure>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Kerala_Backwaters_near_Nedumudy_-_1.jpg/960px-Kerala_Backwaters_near_Nedumudy_-_1.jpg" alt="Calm backwaters and green fields near the village of Nedumudy">
+        <figcaption>4. Village life near Nedumudy</figcaption>
+      </figure>
+      <figure>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Kerala_Backwaters_in_Kochi.jpg/960px-Kerala_Backwaters_in_Kochi.jpg" alt="Backwaters in the city of Kochi">
+        <figcaption>5. The backwaters in Kochi</figcaption>
+      </figure>
+    </div>
+    <p class="credit">Photos: Wikimedia Commons (free licences).</p>
+
+    <h3>The backwaters in numbers</h3>
+    <table>
+      <tr><th>Fact</th><th>Value</th></tr>
+      <tr><td>Total length of waterways</td><td>about 900 km</td></tr>
+      <tr><td>Large lakes linked by canals</td><td>5</td></tr>
+      <tr><td>Rivers flowing into the network</td><td>38</td></tr>
+      <tr><td>Largest lake</td><td>Vembanad Lake, about 96 km long</td></tr>
+      <tr><td>Famous event</td><td>Nehru Trophy snake boat race, every August</td></tr>
+    </table>
+
+    <h3>Why I find it interesting</h3>
+    <ol type="1">
+      <li>It is a whole way of life on water: farming, fishing, schools and shops by boat.</li>
+      <li>Kuttanad, part of the backwaters, grows rice <strong>below sea level</strong> – one of very few places in the world that does this.</li>
+      <li>Tourism there is a good data problem: how many houseboats can the lakes handle before the water gets polluted?</li>
+    </ol>
+
+    <p>Read more: <a href="https://en.wikipedia.org/wiki/Kerala_backwaters" target="_blank" rel="noopener">Kerala backwaters on Wikipedia</a></p>
+  </section>
+
+</body>
+</html>

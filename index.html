@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hashir Mangalathu Asharaf – IT student at Riga Nordic University and aspiring data analyst. Course work, certificates and projects.">
+  <title>Hashir Mangalathu Asharaf – Aspiring Data Analyst</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Apply the saved theme before the page paints (no flash)
+    try { const t = localStorage.getItem("hma-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="logo" href="#top" aria-label="Hashir Mangalathu Asharaf – home"><span>HMA</span><b>.data</b></a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#activities">Class work</a>
+        <a href="#odin">Odin</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="theme-btn" type="button" aria-label="Switch colour theme">◐</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">IT student · Riga Nordic University · from Kerala, India</p>
+          <h1>I turn messy data into <em>clear decisions.</em></h1>
+          <p class="lead">Hi, I'm <strong>Hashir Mangalathu Asharaf</strong>, a 3rd-year Information Technology student in Riga. I'm working towards a career as a <strong>data analyst</strong> – asking good questions, cleaning data and explaining the answer in a simple chart.</p>
+          <div class="cta">
+            <a class="btn" href="#activities">See my course work</a>
+            <a class="btn ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <aside class="report-card" aria-label="Profile summary">
+          <div class="rc-head"><span class="avatar" aria-hidden="true">HMA</span><div><b>Profile report</b><small>updated 2026</small></div></div>
+          <dl class="kpis">
+            <div><dt>Semester</dt><dd>6<small>/8</small></dd></div>
+            <div><dt>Certificates</dt><dd>3</dd></div>
+            <div><dt>Class tasks</dt><dd>4</dd></div>
+            <div><dt>Odin lessons</dt><dd>20</dd></div>
+          </dl>
+          <div class="spark" aria-hidden="true"><i style="--h:30%"></i><i style="--h:45%"></i><i style="--h:38%"></i><i style="--h:62%"></i><i style="--h:55%"></i><i style="--h:80%"></i><i style="--h:92%"></i></div>
+          <p class="rc-note">Trend: learning more every semester ↗</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section" id="about" aria-labelledby="about-h">
+      <div class="wrap">
+        <p class="num">01</p>
+        <h2 id="about-h">About me</h2>
+        <div class="two-col">
+          <div class="prose">
+            <p>I grew up in <strong>Kerala</strong>, the green state of backwaters and coconut trees in the south of India, and moved to <strong>Riga, Latvia</strong> to study IT. Living between two very different places made me curious about patterns: why prices, weather and habits change from one place to another.</p>
+            <p>At university I liked the courses where numbers tell a story – Big Data Processing, Applied Statistics, Optimisation Theory and Business Research Methods. Now I'm building the practical side: web technologies, spreadsheets, SQL and dashboards.</p>
+            <p>Outside class I play <strong>cricket and football</strong>, follow the stock market, play chess online and plan budget trips around Europe (yes, with a spreadsheet).</p>
+          </div>
+          <ol class="timeline" aria-label="Education">
+            <li><time>2026 – now</time><b>Semester 6</b><span>Web Technologies, Generative AI Applications, Blockchain Technologies, Traineeship</span></li>
+            <li><time>Semester 5</time><b>Working with data</b><span>Big Data Processing, Optimisation Theory, System Analysis, Critical Thinking</span></li>
+            <li><time>Semesters 1–4</time><b>Foundations</b><span>Algorithms, Java, OOP, Statistics, Project Management, Business Research Methods</span></li>
+            <li><time>Before RNU</time><b>Higher secondary, Kerala</b><span>Science stream with Mathematics and Computer Science</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section class="section alt" id="skills" aria-labelledby="skills-h">
+      <div class="wrap">
+        <p class="num">02</p>
+        <h2 id="skills-h">Skills</h2>
+        <p class="sub">Self-assessed, measured honestly – like any good dataset.</p>
+        <div class="skills">
+          <div class="chart" role="list" aria-label="Skill levels">
+            <div class="row" role="listitem"><span>Excel &amp; spreadsheets</span><div class="track"><i style="--v:80%"></i></div><b>80</b></div>
+            <div class="row" role="listitem"><span>Statistics</span><div class="track"><i style="--v:70%"></i></div><b>70</b></div>
+            <div class="row" role="listitem"><span>Java &amp; OOP</span><div class="track"><i style="--v:65%"></i></div><b>65</b></div>
+            <div class="row" role="listitem"><span>HTML &amp; CSS</span><div class="track"><i style="--v:65%"></i></div><b>65</b></div>
+            <div class="row" role="listitem"><span>SQL</span><div class="track"><i style="--v:50%"></i></div><b>50</b></div>
+            <div class="row" role="listitem"><span>Power BI</span><div class="track"><i style="--v:35%"></i></div><b>35</b></div>
+            <div class="row" role="listitem"><span>C++</span><div class="track"><i style="--v:55%"></i></div><b>55</b></div>
+          </div>
+          <div class="tags">
+            <h3>Also good at</h3>
+            <ul>
+              <li>Critical thinking</li><li>Project management</li><li>Clear reports</li><li>Teamwork</li>
+              <li>Git &amp; GitHub</li><li>Generative AI &amp; RAG</li><li>AI governance (ISO 42001)</li>
+            </ul>
+            <h3>Languages</h3>
+            <ul><li>Malayalam – native</li><li>English – fluent</li><li>Hindi – good</li><li>Latvian – beginner</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Class activities ===== -->
+    <section class="section" id="activities" aria-labelledby="act-h">
+      <div class="wrap">
+        <p class="num">03</p>
+        <h2 id="act-h">Class activities – Web Technologies</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th scope="col">Date</th><th scope="col">Task</th><th scope="col">What I did</th><th scope="col">Open</th></tr></thead>
+            <tbody>
+              <tr>
+                <td data-label="Date"><time datetime="2026-09-16">16.09.2026</time></td>
+                <td data-label="Task"><b>HTML profile page</b></td>
+                <td data-label="What I did">A plain HTML page about me with 40+ different tags and a table explaining each one.</td>
+                <td data-label="Open"><a class="pill" href="tasks/16-09-2026/index.html">Live page</a></td>
+              </tr>
+              <tr>
+                <td data-label="Date"><time datetime="2026-09-30">30.09.2026</time></td>
+                <td data-label="Task"><b>About me, education &amp; a topic</b></td>
+                <td data-label="What I did">Nested lists for my education and a coloured section about the Kerala Backwaters with 5 photos and a facts table.</td>
+                <td data-label="Open"><a class="pill" href="tasks/30-09-2026/index.html">Live page</a></td>
+              </tr>
+              <tr>
+                <td data-label="Date"><time datetime="2026-10-07">07.10.2026</time></td>
+                <td data-label="Task"><b>All HTML elements + Odin</b></td>
+                <td data-label="What I did">An explorer of all 139 MDN elements with live examples, search and a category chart. Started Odin Intermediate HTML &amp; CSS.</td>
+                <td data-label="Open"><a class="pill" href="tasks/html-elements/index.html">Explorer</a> <a class="pill" href="#odin">Odin work</a></td>
+              </tr>
+              <tr>
+                <td data-label="Date"><time datetime="2026-10-14">14.10.2026</time></td>
+                <td data-label="Task"><b>Certificates, projects &amp; this site</b></td>
+                <td data-label="What I did">Collected my certificates and mini projects into two decks and built this profile site on GitHub Pages.</td>
+                <td data-label="Open"><a class="pill" href="#certificates">Certificates</a> <a class="pill" href="#projects">Projects</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Odin ===== -->
+    <section class="section alt" id="odin" aria-labelledby="odin-h">
+      <div class="wrap">
+        <p class="num">04</p>
+        <h2 id="odin-h">The Odin Project</h2>
+        <p class="sub">A free, open-source web development curriculum. Every practice example I build uses small data or dashboard ideas.</p>
+        <div class="odin-grid">
+          <article class="odin-card main-card">
+            <span class="tag">Completed</span>
+            <h3>Intermediate HTML &amp; CSS</h3>
+            <p>20 lessons – SVG, tables, CSS units and functions, custom properties, forms and validation, and CSS Grid. Each lesson has my notes, a live demo and check-yourself questions.</p>
+            <a class="btn small" href="odin/index.html">Open all 20 lessons</a>
+          </article>
+          <article class="odin-card">
+            <span class="tag">Project</span>
+            <h3>Sign-up Form – “DataNest”</h3>
+            <p>Split-screen design with HTML validation and a password match check.</p>
+            <a class="link" href="odin/projects/sign-up-form/index.html">Live demo →</a>
+          </article>
+          <article class="odin-card">
+            <span class="tag">Project</span>
+            <h3>Admin Dashboard</h3>
+            <p>An analytics workspace built with CSS Grid: sidebar, header, report cards.</p>
+            <a class="link" href="odin/projects/admin-dashboard/index.html">Live demo →</a>
+          </article>
+          <article class="odin-card">
+            <span class="tag">Exercises</span>
+            <h3>CSS Grid practice</h3>
+            <p>Holy Grail, Responsive Holy Grail and a Grid-only dashboard mock-up.</p>
+            <a class="link" href="odin/exercises/03-grid-dashboard-mockup/index.html">Mock-up →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Certificates ===== -->
+    <section class="section" id="certificates" aria-labelledby="cert-h">
+      <div class="wrap">
+        <p class="num">05</p>
+        <h2 id="cert-h">Certificates</h2>
+        <div class="certs">
+          <figure class="cert">
+            <button class="cert-open" data-full="assets/certificates/ai-management-system.jpg" data-title="Artificial Intelligence Management System – Great Learning Academy">
+              <img src="assets/certificates/ai-management-system-thumb.jpg" alt="Certificate: Artificial Intelligence Management System, Great Learning Academy" loading="lazy">
+            </button>
+            <figcaption><b>Artificial Intelligence Management System</b><span>Great Learning Academy · Dec 2024</span></figcaption>
+          </figure>
+          <figure class="cert">
+            <button class="cert-open" data-full="assets/certificates/cpp-diploma.jpg" data-title="Advanced Diploma in Programming through C++ – Entri">
+              <img src="assets/certificates/cpp-diploma-thumb.jpg" alt="Certificate: Advanced Diploma in Programming through C++, Entri" loading="lazy">
+            </button>
+            <figcaption><b>Advanced Diploma in Programming through C++</b><span>Entri · 20 Apr 2025 · 22 h</span></figcaption>
+          </figure>
+          <figure class="cert">
+            <button class="cert-open" data-full="assets/certificates/genai-rag-langchain.jpg" data-title="Generative AI Application with RAG and LangChain – Udemy">
+              <img src="assets/certificates/genai-rag-langchain-thumb.jpg" alt="Certificate: Generative AI Application with RAG and LangChain, Udemy" loading="lazy">
+            </button>
+            <figcaption><b>Generative AI with RAG and LangChain</b><span>Udemy · 30 Apr 2025 · 28 h</span></figcaption>
+          </figure>
+        </div>
+        <p class="more"><a class="btn ghost small" href="assets/decks/Certifications.pptx" download>Download the Certifications deck (PPTX)</a> <span class="muted">More certificates (SQL, Power BI) coming soon.</span></p>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section class="section alt" id="projects" aria-labelledby="proj-h">
+      <div class="wrap">
+        <p class="num">06</p>
+        <h2 id="proj-h">Mini projects</h2>
+        <div class="projects">
+          <article class="project">
+            <p class="p-num">P1</p>
+            <h3>C++ Programming</h3>
+            <p>From the first program to functions, arrays and object-oriented programming – with code examples on every slide.</p>
+            <ul class="meta"><li>34 slides</li><li>Entri course</li></ul>
+            <a class="link" href="assets/projects/cpp-programming.pptx" download>Download PPTX ↓</a>
+          </article>
+          <article class="project">
+            <p class="p-num">P2</p>
+            <h3>Generative AI with RAG &amp; LangChain</h3>
+            <p>How retrieval-augmented generation makes AI answers more accurate, and how LangChain links models, tools and memory.</p>
+            <ul class="meta"><li>30 slides</li><li>Udemy course</li></ul>
+            <a class="link" href="assets/projects/genai-rag-langchain.pptx" download>Download PPTX ↓</a>
+          </article>
+          <article class="project">
+            <p class="p-num">P3</p>
+            <h3>AI Management System</h3>
+            <p>Managing AI responsibly: risks, leadership roles, monitoring and implementing the ISO 42001 standard.</p>
+            <ul class="meta"><li>27 slides</li><li>Great Learning course</li></ul>
+            <a class="link" href="assets/projects/ai-management-system.pptx" download>Download PPTX ↓</a>
+          </article>
+        </div>
+        <p class="more"><a class="btn small" href="assets/decks/Mini_Projects.pptx" download>Download all three in one deck (97 slides)</a></p>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section" id="contact" aria-labelledby="contact-h">
+      <div class="wrap two-col">
+        <div>
+          <p class="num">07</p>
+          <h2 id="contact-h">Contact</h2>
+          <p class="prose">Looking for a junior analyst or a traineeship student? Send me a message.</p>
+          <ul class="contact-list">
+            <li><span>Email</span><a href="mailto:hashrmashraf123@gmail.com">hashrmashraf123@gmail.com</a></li>
+            <li><span>GitHub</span><a href="https://github.com/hashirmashraf123-netizen" target="_blank" rel="noopener">hashirmashraf123-netizen</a></li>
+            <li><span>Based in</span>Riga, Latvia</li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <label>Your name <input name="name" required autocomplete="name"></label>
+          <label>Your email <input name="email" type="email" required autocomplete="email"></label>
+          <label>Message <textarea name="message" rows="5" required minlength="10"></textarea></label>
+          <button class="btn" type="submit">Open in my email app</button>
+          <p class="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">© 2026 Hashir Mangalathu Asharaf · Built with plain HTML, CSS and JavaScript · <a href="#top">Back to top ↑</a></div>
+  </footer>
+
+  <dialog class="viewer" id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-head"><h3 id="viewer-title">Certificate</h3><button type="button" class="close" aria-label="Close">✕</button></div>
+    <img alt="">
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
